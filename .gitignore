@@ -1,0 +1,15 @@
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
+
+# Dépendances (aucune pour l'instant — pas de bundler)
+node_modules/

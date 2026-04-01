@@ -1,0 +1,22 @@
+{
+  "resolution": { "w": 1080, "h": 1920 },
+  "player": { "speed": 300, "jumpForce": 800 },
+  "level": {
+    "scrollSpeed": 80,
+    "minigameTriggerEvery": 500,
+    "zones": 3
+  },
+  "grid": {
+    "cols": 4,
+    "rows": 4,
+    "intervalSeconds": 3,
+    "memoryModeStartsAtZone": 2
+  },
+  "minigames": { "durationSeconds": 15 },
+  "scoring": {
+    "gridSuccessBase": 100,
+    "gridMultiplier": 1.5,
+    "minigameBonusBase": 500
+  },
+  "leaderboard": { "maxEntries": 10 }
+}

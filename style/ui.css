@@ -1,0 +1,42 @@
+/* ui.css — Styles globaux + variables CSS de la palette néon Climbrain */
+
+:root {
+  --color-bg:        #05050F;
+  --color-cyan:      #00F0FF;
+  --color-violet:    #B400FF;
+  --color-success:   #00FF8C;
+  --color-error:     #FF2D55;
+  --color-ui:        #DCE8FF;
+  --color-platform:  #1A1A2E;
+
+  /* Personnages */
+  --color-peter:     #00C8FF;
+  --color-arnold:    #44FF44;
+  --color-jenny:     #FF2D55;
+  --color-gabriel:   #B400FF;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-bg);
+}
+
+#gameCanvas {
+  display: block;
+  cursor: default;
+}
